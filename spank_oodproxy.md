@@ -1,6 +1,6 @@
 # This document is WIP and is very incomplete
 
-# BYU's oodproxy:  spank_oodproxy
+# spank_oodproxy
 
 ## Overview
 
