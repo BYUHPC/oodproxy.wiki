@@ -18,4 +18,6 @@ Relevant diagrams:
 Demo:
 ![VNC Direct Demo](https://github.com/user-attachments/assets/87d515d4-960e-436a-a511-392a0b583cba)
 
+This video is real time with no cuts, it's not sped up, and it was recorded on a 4K screen at 4K but converted to a 15 FPS animated GIF. I.e. it's even better performance in real life.
+
 You can even remove one of the clicks by selecting "Always Open Similar Files" in the right click menu of the downloads list in the Firefox interface or "Always open files of this type" in Chrome.
