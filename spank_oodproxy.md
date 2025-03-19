@@ -1,5 +1,3 @@
-# This document is WIP and is very incomplete
-
 # spank_oodproxy
 
 ## Overview
