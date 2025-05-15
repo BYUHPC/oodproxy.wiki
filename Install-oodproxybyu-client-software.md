@@ -77,9 +77,10 @@ Once installed, follow these steps to use the oodproxybyu client:
 - The job must be configured to work with the **oodproxybyu-enabled proxy**.
 2. You will see an Open OnDemand job card similar to the following:
 
-> _![Example job card image](insert-image-url-here)_
+![rdp_card](https://github.com/user-attachments/assets/a2235dfa-f614-495a-8aa7-6eed5319fa42)
 
-3. Click the **“VNC”** or **“RDP”** button on the card.
+
+3. Click the **“VNC”** or **“RDP”** button on the card as highlighted here in red.
 4. Your browser will download a `.ood` config file.
 5. Click the downloaded config file in your browser’s download menu.
 
