@@ -82,9 +82,9 @@ Once installed, follow these steps to use the oodproxybyu client:
 
 3. Click the **“VNC”** or **“RDP”** button on the card as highlighted here in red.
 4. Your browser will download a `.oodproxybyu` config file.
-5. Click the downloaded config file in your browser’s download menu.
+5. Click the downloaded config file in your browser’s download menu as highlighted in red below.
 
-> _![Clicking the config file](insert-image-url-here)_
+![oodproxybyu_download](https://github.com/user-attachments/assets/906bc217-f456-4b9e-8bb3-791899c1533f)
 
 6. The oodproxybyu client will:
 - Create a secure encrypted tunnel.
