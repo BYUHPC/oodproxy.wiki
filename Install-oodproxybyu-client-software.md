@@ -1,6 +1,6 @@
 # Accessing Desktops via Open OnDemand
 
-Open OnDemand allows users to access Linux or Windows desktops through the web without needing to install any software. However, **if you want to connect directly from your local computer** using VNC or RDP, you'll need to install a few additional tools.
+Open OnDemand allows users to access Linux or Windows desktops through the web without needing to install any client software. However, **if you want to connect directly from your local computer** using VNC or RDP, you'll need to install a few additional tools.
 
 ## Table of Contents
 
@@ -74,7 +74,6 @@ The oodproxybyu client downloads a configuration file from the Open OnDemand ser
 Once installed, follow these steps to use the oodproxybyu client:
 
 1. Launch a desktop job (Linux or Windows) through your HPC cluster’s Open OnDemand interface.
-- The job must be configured to work with the **oodproxybyu-enabled proxy**.
 2. You will see an Open OnDemand job card similar to the following:
 
 ![rdp_card](https://github.com/user-attachments/assets/a2235dfa-f614-495a-8aa7-6eed5319fa42)
