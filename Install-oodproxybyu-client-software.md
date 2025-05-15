@@ -81,7 +81,7 @@ Once installed, follow these steps to use the oodproxybyu client:
 
 
 3. Click the **“VNC”** or **“RDP”** button on the card as highlighted here in red.
-4. Your browser will download a `.ood` config file.
+4. Your browser will download a `.oodproxybyu` config file.
 5. Click the downloaded config file in your browser’s download menu.
 
 > _![Clicking the config file](insert-image-url-here)_
