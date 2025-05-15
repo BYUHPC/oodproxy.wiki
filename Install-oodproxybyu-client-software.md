@@ -61,7 +61,8 @@ TurboVNC is the VNC client used to connect to Linux desktops.
 
 The oodproxybyu client downloads a configuration file from the Open OnDemand server and launches a secure connection using VNC or RDP.
 
-1. Download the client from the [BYU HPC GitHub Repo](https://github.com/BYUHPC/oodproxy/blob/main/client/windows/ood_proxy_byu_setup.exe).
+1. Download the client from the [BYU HPC GitHub Repo](https://github.com/BYUHPC/oodproxy/blob/main/client/windows/ood_proxy_byu_setup.exe).  Go to the link listed above, and click the download button as highlighted here in red:
+![github_highlighted_download](https://github.com/user-attachments/assets/7222effc-395e-4b21-b197-f2754b809cda)
 2. Double-click the installer.
 - Ensure **Stunnel** and **TurboVNC** are already installed.
 - The installation is quick and straightforward.
@@ -88,3 +89,5 @@ Once installed, follow these steps to use the oodproxybyu client:
 - Create a secure encrypted tunnel.
 - Launch TurboVNC or your system's RDP client.
 - Connect you directly to your desktop session.
+
+
