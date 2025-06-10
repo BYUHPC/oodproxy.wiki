@@ -6,7 +6,7 @@ Code is broken up into various directories for the various components:
 
 Presentation at Global Open OnDemand Conference 2025:
 - [Google Slides](https://docs.google.com/presentation/d/1wJRPr30OO8qhHPfV76XMBSPA21qJKvwzHNUdRWFPGY8/edit?usp=sharing)
-- Video will be linked as soon as it's posted by GOOD
+- [Video](https://vimeo.com/1088885816)
 
 Relevant diagrams:
 ![Overview](https://github.com/user-attachments/assets/b4722d44-1236-49a5-915a-1b1ea135fca4)
