@@ -69,6 +69,7 @@ The oodproxybyu client downloads a configuration file from the Open OnDemand ser
 
 ---
 ### Note to Enterprise clients in a Windows Domain
+
 Domain users must run the ood_proxy_policy_installer.exe before installing the ood_proxy_byu client.  Download the policy installer from this github repository.
 
 Why do we need a ood_proxy_policy_installer?
