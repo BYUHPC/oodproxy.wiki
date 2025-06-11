@@ -68,6 +68,13 @@ The oodproxybyu client downloads a configuration file from the Open OnDemand ser
 - The installation is quick and straightforward.
 
 ---
+### Note to Enterprise clients in a Windows Domain
+Domain users must run the ood_proxy_policy_installer.exe before installing the ood_proxy_byu client.  Download the policy installer from this github repository.
+
+Why do we need a ood_proxy_policy_installer?
+
+The ood_proxy_byu client gets the temporary Windows password for your job's VM from the Open OnDemand server and inserts it into the local keystore on your client, and then attempts to connect to the remote RDP serves. Windows clients that are joined to a domain, by default, will not allow users to use credentials in their local key store.  Instead, the domain wants to encourage the use of domain authentication.  Our 7lbd VMs running on an HPC cluster are not a member of a domain, and use temporary once-per-job passwords.  In order to allow domain-joined clients to use a temporary password in the key store, we need to add an exception policy to the local machine to allow authentication to just one IP address using the local keystore.  The IP address 127.12.25.37 is actually the loopback adapter of the local machine, similar to 127.0.0.1.  A different loopback IP address was chosen to prevent collisions with other uses of 127.0.0.1.  The IP address 127.12.25.37 is used by stunnel when creating a tunnel to the remote machine running on the HPC cluster.  This 127.12.25.37 address is hard-coded into the Windows ood_proxy_byu client code and will not change.
+---
 
 ## Using the oodproxybyu Client
 
