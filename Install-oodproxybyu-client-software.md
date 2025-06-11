@@ -78,7 +78,7 @@ The ood_proxy_byu client gets the temporary Windows password for your job's VM f
 
 #### What the ood_proxy_policy_installer does
 
-The policy installer just installs 4 registry keys.  This could also be done by manually creating a local policy with the same exceptions.
+The policy installer just installs 4 registry keys.  This could also be done manually by including a local policy with the same exceptions.  The ood_proxy_byu installer looks for these four keys if the client is joined to the domain before allowing install.
 
 ```
 Root: HKLM; Check: IsDomainJoined; Subkey: "SOFTWARE\Policies\Microsoft\Windows\CredentialsDelegation"; ValueType: dword; ValueName: "AllowSavedCredentials"; ValueData: 1
