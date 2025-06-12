@@ -72,11 +72,11 @@ The oodproxybyu client downloads a configuration file from the Open OnDemand ser
 
 Domain users must run the ood_proxy_policy_installer.exe before installing the ood_proxy_byu client.  Download the policy installer from this github repository.
 
-#### Why we need a ood_proxy_policy_installer
+#### Why we need policy exceptions as part of the install on a domain client
 
 The ood_proxy_byu client gets the temporary Windows password for your job's 7lbd VM from the Open OnDemand server and inserts it into the local Windows Credential Manager on your client.  Once the credentials are in the credential manager, the client attempts to connect to the remote RDP server. Windows clients that are joined to a domain, by default, will not allow users to use credentials in their local credential manager.  Instead, the domain wants to encourage the use of domain authentication.  Our 7lbd VMs running on an HPC cluster are not a member of a domain, and use temporary once-per-job passwords.  In order to allow domain-joined clients to use a temporary password in the Windows Credential Manager, we need to add an exception policy to the local machine to allow authentication to just one IP address using the local credential manager instead of active directory.  The IP address 127.12.25.37 is actually the loopback adapter of the local machine, similar to 127.0.0.1.  The random 127.12.25.37 loopback IP address was chosen to prevent collisions with other uses of 127.0.0.1.  The IP address 127.12.25.37 is used by stunnel when creating a tunnel to the remote machine running on the HPC cluster.  This 127.12.25.37 address is hard-coded into the Windows ood_proxy_byu client code and will not change.
 
-#### What the ood_proxy_policy_installer does
+#### What policies are added
 
 The policy installer installs 4 registry keys.  This policy could also be added manually by including a local policy with the same exceptions.  The ood_proxy_byu installer looks for these four keys if the client is joined to the domain before allowing install of the client.
 
@@ -86,7 +86,7 @@ Root: HKLM; Check: IsDomainJoined; Subkey: "SOFTWARE\Policies\Microsoft\Windows\
 Root: HKLM; Check: IsDomainJoined; Subkey: "SOFTWARE\Policies\Microsoft\Windows\CredentialsDelegation\AllowSavedCredentials"; ValueType: string; ValueName: "1"; ValueData: "TERMSRV/127.12.25.37"
 Root: HKLM; Check: IsDomainJoined; Subkey: "SOFTWARE\Policies\Microsoft\Windows\CredentialsDelegation\AllowSavedCredentialsWhenNTLMOnly"; ValueType: string; ValueName: "1"; ValueData: "TERMSRV/127.12.25.37"
 ```
-There is no uninstaller for this policy installer.  If you do not have any other similar policies that allow exceptions for other hosts, you can delete these 4 keys manually to uninstall.  If you have other similar policies, you should only delete the entries for 127.12.25.37, and leave the "AllowSavedCredentials" and "AllowSavedCredentialsWhenNTLMOnly" keys intact.
+The uninstaller asks if you want to remove all of these keys.  If you do not have any other similar policies that allow exceptions for other hosts, you can safely remove these keys with the uninstaller.  If you have other similar policies, you should only delete the entries for 127.12.25.37, and leave the "AllowSavedCredentials" and "AllowSavedCredentialsWhenNTLMOnly" keys intact manually.
 
 ---
 
