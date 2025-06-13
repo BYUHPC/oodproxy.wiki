@@ -86,7 +86,7 @@ Root: HKLM; Check: IsDomainJoined; Subkey: "SOFTWARE\Policies\Microsoft\Windows\
 Root: HKLM; Check: IsDomainJoined; Subkey: "SOFTWARE\Policies\Microsoft\Windows\CredentialsDelegation\AllowSavedCredentials"; ValueType: string; ValueName: "1"; ValueData: "TERMSRV/127.12.25.37"
 Root: HKLM; Check: IsDomainJoined; Subkey: "SOFTWARE\Policies\Microsoft\Windows\CredentialsDelegation\AllowSavedCredentialsWhenNTLMOnly"; ValueType: string; ValueName: "1"; ValueData: "TERMSRV/127.12.25.37"
 ```
-The uninstaller asks if you want to remove all of these keys.  If you do not have any other similar policies that allow exceptions for other hosts, you can safely remove these keys with the uninstaller.  If you have other similar policies, you should only delete the entries for 127.12.25.37, and leave the "AllowSavedCredentials" and "AllowSavedCredentialsWhenNTLMOnly" keys intact manually.
+The uninstaller will attempt to remove all of these keys.  If you do not have any other similar policies that allow exceptions for other hosts, the uninstaller will remove all of these keys.  If you have other similar policies, the uninstaller will only remove the keys for 127.12.25.37.
 
 ---
 
