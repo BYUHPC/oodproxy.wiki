@@ -109,4 +109,12 @@ Once installed, follow these steps to use the oodproxybyu client:
 - Launch TurboVNC or your system's RDP client.
 - Connect you directly to your desktop session.
 
+## Your credentials did not work error (on a Windows client)
+
+There are a number of reasons why authentication may not on a Windows client
+1.  If the client is a member of a domain, (as explained above) a couple of policies with exceptions will need to be in place for authentication to work.  Even if these policies are installed on the local machine, it is possible that a policy from the domain is overriding the exceptions created by the installer.
+2.  The Windows client requires the use of saved credentials in the Windows credential manager to connect to the remote machine.  There are a number of policies that can prohibit the use of saved credentials.  These could be set on the local machine, or in a domain.
+3.  If the error says "Windows Defender Credential Guard does not allow using saved credentials" then you will need to disable Windows Defender Credential Guard on that machine before authentication will work properly.  This error will affect both stand-alone machines and domain-attached machines.
+
+
 
